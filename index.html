@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanobia - Graphic Designer</title>
+<style>
+body{margin:0;background:#fff8f0;text-align:center;font-family:Georgia}
+nav{background:#fff;position:sticky;top:0;padding:12px;color:#b8963e;font-weight:bold;letter-spacing:1px;box-shadow:0 2px 10px #eee}
+nav span{margin:0 8px;font-size:12px}
+h1{font-size:55px;color:#c9a227;margin:10px 0 0}
+.subtitle{color:#8a6d2b;letter-spacing:2px}
+img{width:100%;max-width:700px;display:block;margin:0 auto}
+.btn{background:#f7ead0;border:1px solid #c9a227;padding:10px 20px;border-radius:20px;color:#8a6d2b;display:inline-block;margin:15px}
+.petal{position:fixed;top:-20px;animation:fall linear infinite;z-index:99}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+footer{padding:20px;color:#888;font-size:13px}
+</style>
+</head>
+<body>
+<nav><span>HOME</span><span>ABOUT</span><span>SERVICES</span><span>WORK</span><span>CONTACT</span></nav>
+
+<h1>SANOBIA</h1>
+<div class="subtitle">— Graphic Designer - Portfolio —</div>
+<div style="margin:15px">🌸 CAKE &nbsp; ☕ COFFEE &nbsp; 💐 PERFUME &nbsp; 💌 INVITATION 🌸</div>
+<div style="color:#c9a227">CREATIVE • ELEGANT • TIMELESS</div>
+
+<img src="page1.jpg">
+<img src="page2.jpg">
+<img src="page3.jpg">
+<img src="page4.jpg">
+<img src="page5.jpg">
+<img src="page6.jpg">
+<img src="page7.jpg">
+<img src="page8.jpg">
+<img src="page9.jpg">
+<img src="page10.jpg">
+<img src="page11.jpg">
+
+<h2 style="color:#c9a227">LET'S WORK TOGETHER</h2>
+<p>Have a creative project in mind? Feel free to connect with me.</p>
+<div class="btn">WhatsApp</div> <div class="btn">Instagram</div> <div class="btn">Email Me</div>
+<footer>© 2026 Sanobia Allahdina | Graphic Designer</footer>
+
+<script>
+for(let i=0;i<18;i++){
+let s=document.createElement('div');
+s.className='petal';s.innerHTML='🌸';
+s.style.left=Math.random()*100+'vw';
+s.style.animationDuration=(Math.random()*3+4)+'s';
+s.style.fontSize=(Math.random()*12+12)+'px';
+document.body.appendChild(s);
+}
+</script>
+</body>
+</html>
